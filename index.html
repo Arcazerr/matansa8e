@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8E Matansa | Kelas Unggulan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #0ea5e9 0%, #22c55e 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .wave-shape {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+        
+        .wave-shape svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 150px;
+        }
+        
+        .wave-shape .shape-fill {
+            fill: #ffffff;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/57bd2316-1613-4822-9169-a03acde4a6c2.png" alt="Logo Sekolah Matansa berupa lingkaran dengan lambang buku dan pena berwarna putih di atas background biru" class="h-10 w-10 rounded-full">
+                    <div>
+                        <h1 class="text-xl font-bold">MATANSA</h1>
+                        <p class="text-xs text-white/80">MTSN 1 Kebumen</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="hover:text-emerald-100 transition">Beranda</a>
+                    <a href="#tentang" class="hover:text-emerald-100 transition">Tentang</a>
+                    <a href="#anggota" class="hover:text-emerald-100 transition">Anggota Kelas</a>
+                    <a href="#jadwal" class="hover:text-emerald-100 transition">Jadwal</a>
+                    <a href="#galeri" class="hover:text-emerald-100 transition">Galeri</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative gradient-bg text-white pt-20 pb-32">
+        <div class="wave-shape">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 flex flex-col items-start mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Kelas <span class="text-emerald-200">8E Matansa</span></h1>
+                <p class="text-lg mb-6">Kelas Unggulan dengan prestasi gemilang dan semangat belajar tinggi. Selalu menjadi yang terdepan dalam akademik dan non-akademik.</p>
+                <div class="flex space-x-4">
+                    <a href="#anggota" class="bg-white text-blue-600 px-6 py-2 rounded-full font-medium hover:bg-gray-100 transition">Lihat Anggota</a>
+                    <a href="#galeri" class="border border-white text-white px-6 py-2 rounded-full font-medium hover:bg-white hover:text-blue-600 transition">Galeri</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 justify-center flex">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f16818c8-e123-45ba-a5a1-10d879e1df45.png" alt="Siswa Kelas 8E sedang belajar di ruang kelas modern dengan dinding berwarna biru muda dan peralatan digital" class="rounded-lg shadow-xl border-4 border-white transform hover:scale-105 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- New Album Section -->
+    <div class="container mx-auto px-6 mt-12">
+        <h2 class="text-3xl font-bold text-green mb-4">Album Kelas (on proses)</h2>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold text-emerald-200">Album</h3>
+            <p class="text-gray-300">Album ini menampilkan lagu-lagu favorit dari kelas 8E</p>
+            <div class="mt-4">
+                <a href="https://open.spotify.com/album/3Id3VUk9jSKBD1guNo1buF" target="_blank" class="bg-emerald-500 text-white px-4 py-2 rounded-full hover:bg-emerald-600 transition">Dengarkan di Spotify</a>
+            </div>
+        </div>
+    </section>
+    <!-- Tentang Kelas Section -->
+    <section id="tentang" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-blue-600 mb-2">Tentang Kelas 8E</h2>
+                <div class="w-20 h-1 bg-emerald-500 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Kelas yang penuh dengan bakat dan potensi yang siap dikembangkan</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-blue-600">Visi</h3>
+                    <p class="text-gray-600">Menjadi kelas terdepan dalam prestasi akademik dan non-akademik dengan berlandaskan karakter yang mulia.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-14 h-14 bg-emerald-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-emerald-600">Misi</h3>
+                    <p class="text-gray-600">Menciptakan lingkungan belajar yang kolaboratif, kreatif, dan inovatif untuk mengembangkan potensi setiap siswa secara optimal.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-blue-600">Prestasi</h3>
+                    <p class="text-gray-600">Juara 1 Lomba Sains Tingkat Sekolah, Juara 2 Voli Putra Antar Kelas, dan berbagai prestasi lainnya di bidang akademik dan non-akademik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anggota Kelas Section -->
+    <section id="anggota" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-emerald-600 mb-2">Anggota Kelas</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Siswa-siswi berprestasi yang membanggakan Kelas 8E Matansa</p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                <!-- Student Card 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+                    <img src class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg text-blue-600">Valencia Arka Saputra</h3>
+                        <p class="text-gray-600">Ketua Kelas</p>
+                    </div>
+                </div>
+                <!-- Student Card 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+                    <img class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg text-blue-600">Azka Dwi Nugraheni</h3>
+                        <p class="text-gray-600">Wakil Ketua</p>
+                    </div>
+                </div>
+                <!-- Student Card 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+                    <img class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg text-blue-600">Kamila Kurnia</h3>
+                        <p class="text-gray-600">Sekretaris</p>
+                    </div>
+                </div>
+                <!-- Student Card 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+                    <img class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg text-blue-600">Aqil Mubaraok Junaedi</h3>
+                        <p class="text-gray-600">Bendahara</p>
+                    </div>
+                </div>
+                <!-- Student Card 5 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+                    <img class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg text-blue-600">Nabhan Ahmadi</h3>
+                        <p class="text-gray-600">Keterbukaan</p>
+                    </div>
+                </div>
+                <!-- View More Button -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover flex items-center justify-center">
+                    <div class="p-6 text-center">
+                        <h3 class="font-semibold text-lg text-emerald-600">Lihat Semua</h3>
+                        <p class="text-gray-600 text-sm">32 Siswa Total</p>
+                        <button onclick="showAllStudents()" class="mt-4 bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-medium hover:bg-blue-200 transition">Muat Lebih</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengumuman Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-emerald-600 mb-2">Pengumuman Terkini</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Informasi terbaru seputar kegiatan kelas dan sekolah</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Announcement 1 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden border border-gray-200 card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9d60b78b-3873-485a-a540-9c9b218bf7e6.png" alt="Poster kegiatan study tour ke museum dan taman edukasi dengan tulisan 'Study Tour 8E' warna cerah" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-blue-600 mb-2">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            15 Juni 2023
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Study Tour Tema Budaya</h3>
+                        <p class="text-gray-600 mb-4">Kelas 8E akan mengadakan study tour ke Bali pada tanggal 20 Maret 2026.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-800 transition">Selengkapnya →</a>
+                    </div>
+                </div>
+                <!-- Announcement 2 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden border border-gray-200 card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/012df919-e9fb-46ad-bb1d-49e91a467254.png" alt="Papan pengumuman dengan tulisan 'Deadline Tugas Projek IPA' dan gambar simbol sains" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-blue-600 mb-2">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            10 Juni 2023
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Deadline Tugas Projek IPA</h3>
+                        <p class="text-gray-600 mb-4">Batas akhir pengumpulan tugas projek IPA tema "Sitem sel" adalah tanggal 18 Juni 2025.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-800 transition">Selengkapnya →</a>
+                    </div>
+                </div>
+                <!-- Announcement 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden border border-gray-200 card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3e0cf2e4-d1c4-40a1-90cc-d3ad59e1a105.png" alt="Gambar piala dan medali dengan latar biru untuk pengumuman lomba matematika" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-blue-600 mb-2">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            5 Juni 2023
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Juara Lomba Matematika</h3>
+                        <p class="text-gray-600 mb-4">Selamat kepada Keenand Aqila Rizanuar Putra dari 8E yang meraih juara Harapan 2 Lomba Matematika Tingkat Kabupaten.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-800 transition">Selengkapnya →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jadwal Pelajaran Section -->
+    <section id="jadwal" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-blue-600 mb-2">Jadwal Pelajaran</h2>
+                <div class="w-20 h-1 bg-emerald-500 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Jadwal mata pelajaran Kelas 8E semester genap 2022/2023</p>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white rounded-lg overflow-hidden">
+                    <thead class="gradient-bg text-white">
+                        <tr>
+                            <th class="py-3 px-4 text-left">Hari</th>
+                            <th class="py-3 px-4 text-left">Jam 1</th>
+                            <th class="py-3 px-4 text-left">Jam 2</th>
+                            <th class="py-3 px-4 text-left">Jam 3</th>
+                            <th class="py-3 px-4 text-left">Jam 4</th>
+                            <th class="py-3 px-4 text-left">Jam 5</th>
+                            <th class="py-3 px-4 text-left">Jam 6</th>
+                            <th class="py-3 px-4 text-left">Jam 7</th>
+                            <th class="py-3 px-4 text-left">Jam 8</th>
+                            <th class="py-3 px-4 text-left">Jam 9</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-3 px-4 font-medium">Senin</td>
+                            <td class="py-3 px-4">Upacara</td>
+                            <td class="py-3 px-4">Olahraga</td>
+                            <td class="py-3 px-4">Olahraga</td>
+                            <td class="py-3 px-4">Olahraga</td>
+                            <td class="py-3 px-4">IPS</td>
+                            <td class="py-3 px-4">IPS</td>
+                            <td class="py-3 px-4">B.Arab</td>
+                            <td class="py-3 px-4">B.Arab</td>
+                            <td class="py-3 px-4">B.Arab</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-3 px-4 font-medium">Selasa</td>
+                            <td class="py-3 px-4">B.Jawa</td>
+                            <td class="py-3 px-4">B.jawa</td>
+                            <td class="py-3 px-4">BK</td>
+                            <td class="py-3 px-4">SKI</td>
+                            <td class="py-3 px-4">SKI</td>
+                            <td class="py-3 px-4">Informatika</td>
+                            <td class="py-3 px-4">Informatika</td>
+                            <td class="py-3 px-4">QH</td>
+                            <td class="py-3 px-4">QH</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-3 px-4 font-medium">Rabu</td>
+                            <td class="py-3 px-4">IPS</td>
+                            <td class="py-3 px-4">IPS</td>
+                            <td class="py-3 px-4">B.ing</td>
+                            <td class="py-3 px-4">B.ing</td>
+                            <td class="py-3 px-4">Fiqih</td>
+                            <td class="py-3 px-4">Fiqih</td>
+                            <td class="py-3 px-4">IPA</td>
+                            <td class="py-3 px-4">IPA</td>
+                            <td class="py-3 px-4">IPA</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-3 px-4 font-medium">Kamis</td>
+                            <td class="py-3 px-4">B.ing</td>
+                            <td class="py-3 px-4">B.ing</td>
+                            <td class="py-3 px-4">IPA</td>
+                            <td class="py-3 px-4">IPA</td>
+                            <td class="py-3 px-4">PP</td>
+                            <td class="py-3 px-4">PP</td>
+                            <td class="py-3 px-4">Tahfidz</td>
+                            <td class="py-3 px-4">Tahfidz</td>
+                            <td class="py-3 px-4">Tahfidz</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-3 px-4 font-medium">Jumat</td>
+                            <td class="py-3 px-4">Matematika</td>
+                            <td class="py-3 px-4">Matematika</td>
+                            <td class="py-3 px-4">B.indonesia</td>
+                            <td class="py-3 px-4">B.indonesia</td>
+                            <td class="py-3 px-4">B.indonesia</td>
+                            <td class="py-3 px-4">-</td>
+                         </tr>   
+                            <tr class="hover:bg-gray-50">
+                            <td class="py-3 px-4 font-medium">Sabtu</td>
+                            <td class="py-3 px-4">SBK</td>
+                            <td class="py-3 px-4">SBK</td>
+                            <td class="py-3 px-4">AA</td>
+                            <td class="py-3 px-4">AA</td>
+                            <td class="py-3 px-4">Matematika</td>
+                            <td class="py-3 px-4">Matematika</td>
+                            <td class="py-3 px-4">Matematika</td>
+                            <td class="py-3 px-4">B.indonesia</td>
+                            <td class="py-3 px-4">B.indonesia</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Section -->
+    <section id="galeri" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-emerald-600 mb-2">Galeri Kegiatan</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Momen berharga dan dokumentasi kegiatan Kelas 8E Matansa</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <img class="w-full h-48 md:h-64 object-cover rounded-lg">
+                <img class="w-full h-48 md:h-64 object-cover rounded-lg">
+                <img class="w-full h-48 md:h-64 object-cover rounded-lg">
+                <img class="w-full h-48 md:h-64 object-cover rounded-lg">
+                <img class="w-full h-48 md:h-64 object-cover rounded-lg">
+                <img class="w-full h-48 md:h-64 object-cover rounded-lg">
+            </div>
+            <div class="text-center mt-8">
+                <button class="bg-blue-100 text-blue-600 px-6 py-2 rounded-full font-medium hover:bg-blue-200 transition">Lihat Galeri Lengkap</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section class="py-16 gradient-bg text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Hubungi Kami</h2>
+                    <p class="mb-6 max-w-md">Untuk informasi lebih lanjut tentang Kelas 8E Matansa, silakan hubungi kami melalui kontak di bawah ini.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <svg class="w-6 h-6 flex-shrink-0 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-semibold">Email</h4>
+                                <p class="text-blue-100">aankbm12@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-6 h-6 flex-shrink-0 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-semibold">Group WhatsApp</h4>
+                                <p class="text-blue-100">https://chat.whatsapp.com/kelas8E</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="w-6 h-6 flex-shrink-0 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-semibold">Wali Kelas</h4>
+                                <p class="text-blue-100">Astri, S.Pd. (081234567890)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Kirim Pesan</h2>
+                    <form>
+                        <div class="grid grid-cols-1 gap-6">
+                            <div>
+                                <label class="block mb-1">Nama</label>
+                                <input type="text" class="w-full px-4 py-2 bg-white/20 border border-white/30 rounded focus:outline-none focus:ring-2 focus:ring-white">
+                            </div>
+                            <div>
+                                <label class="block mb-1">Email</label>
+                                <input type="email" class="w-full px-4 py-2 bg-white/20 border border-white/30 rounded focus:outline-none focus:ring-2 focus:ring-white">
+                            </div>
+                            <div>
+                                <label class="block mb-1">Pesan</label>
+                                <textarea rows="4" class="w-full px-4 py-2 bg-white/20 border border-white/30 rounded focus:outline-none focus:ring-2 focus:ring-white"></textarea>
+                            </div>
+                            <button type="submit" class="bg-white text-blue-600 px-6 py-2 rounded-full font-medium hover:bg-gray-100 transition">Kirim Pesan</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3ed2b628-8d45-458a-9501-95a87e043377.png" alt="Logo kecil Sekolah Matansa dengan warna putih" class="h-8 w-8">
+                        <h3 class="text-xl font-bold">8E MATANSA 2023</h3>
+                    </div>
+                    <p class="text-blue-300">Kelas Unggulan MTSN 1 Kebumen Contoh dengan berbagai prestasi gemilang dan semangat belajar tinggi.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Tautan Cepat</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#beranda" class="text-blue-300 hover:text-white transition">Beranda</a></li>
+                        <li><a href="#tentang" class="text-blue-300 hover:text-white transition">Tentang Kelas</a></li>
+                        <li><a href="#anggota" class="text-blue-300 hover:text-white transition">Anggota Kelas</a></li>
+                        <li><a href="#jadwal" class="text-blue-300 hover:text-white transition">Jadwal</a></li>
+                        <li><a href="#galeri" class="text-blue-300 hover:text-white transition">Galeri</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Sosial Media</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-blue-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="bg-blue-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="bg-blue-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-8 pt-8 text-center text-blue-300">
+                <p>© 2025 Kelas 8E Matansa. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to toggle mobile menu
+        document.querySelector('nav button').addEventListener('click', function() {
+            const mobileMenu = document.querySelector('nav .hidden.md\\:flex');
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+            mobileMenu.classList.toggle('flex-col');
+            mobileMenu.classList.toggle('absolute');
+            mobileMenu.classList.toggle('top-16');
+            mobileMenu.classList.toggle('left-0');
+            mobileMenu.classList.toggle('bg-blue-600');
+            mobileMenu.classList.toggle('w-full');
+            mobileMenu.classList.toggle('p-6');
+            mobileMenu.classList.toggle('space-y-4');
+            mobileMenu.classList.toggle('space-x-8');
+            mobileMenu.classList.toggle('md:space-y-0');
+        });
+
+        // Function to show all students (mockup only)
+        function showAllStudents() {
+            alert('Fitur ini akan menampilkan daftar lengkap 32 siswa kelas 8E Matansa');
+        }
+    </script>
+</body>
+</html>
+
+
+
